@@ -12,6 +12,7 @@ import profile4 from './assets/rmp-profile4.png'
 
 import { useState, useCallback, memo, useEffect } from 'react'
 import { BrowserRouter, Routes, Route, Link, useNavigate } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 
 // Memoized skill component to prevent unnecessary re-renders
 const Skill = memo(function Skill({ name, variant = 1 }) {
@@ -1009,6 +1010,7 @@ function AppWrapper() {
         <Route path="/projects/jobtracker" element={<JobTrackerCaseStudy />} />
         <Route path="/projects/ratemyprofessor" element={<RMPCaseStudy />} />
       </Routes>
+      <Analytics />
     </BrowserRouter>
   );
 }
